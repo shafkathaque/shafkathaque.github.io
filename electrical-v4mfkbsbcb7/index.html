@@ -1,415 +1,396 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Shafkat Haque</title>
-    <meta name="author" content="Shafkat Haque">
-    <meta name="description" content="Portfolio of Shafkat Haque, Electrical Engineering MEng student specializing in Energy and Environment, power systems, and renewable energy.">
-    <meta name="robots" content="noindex, nofollow">
-    <meta name="referrer" content="no-referrer">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
+<meta charset="utf-8">
+<title>Shafkat Haque</title>
+<meta name="author" content="Shafkat Haque">
+<meta name="description" content="Portfolio of Shafkat Haque, Electrical Engineering MEng student specializing in Energy and Environment, power systems, and renewable energy.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315304a'/%3E%3Cpath d='M18 5 9 18h6l-1 9 9-13h-6z' fill='%23f4b43c'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 <style>
-body, div, p, a {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 13px;
-    word-spacing: -1px;
-    color: #383737;
-    letter-spacing: -0.15px;
+@font-face { font-family: "Hanken Grotesk"; src: url(assets/fonts/hanken-grotesk.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  color-scheme: light;
+  --page: #f6f8fa; --ink: #13202c; --text: #4b5a68; --line: #d9e0e6; --raised: #ffffff; --spark: #a35f00; --grid: #cbd5dd;
 }
-body {
-    margin: 0px !important;
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111820; --ink: #eef3f7; --text: #a2b0bd; --line: #28333e; --raised: #1a232d; --spark: #f4b43c; --grid: #25313c;
 }
-h2 {
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #111820; --ink: #eef3f7; --text: #a2b0bd; --line: #28333e; --raised: #1a232d; --spark: #f4b43c; --grid: #25313c;
+  }
 }
-.main-div {
-    width: 100%;
-    max-width: 1200px;
-    border: 0px;
-    margin: 20px auto;
-}
-@media only screen and (min-width: 600.01px) {
-    .hero-section-1-and-2 {
-        display: flex;
-        flex-direction: row-reverse;
-        align-items: flex-start;
-    }
-    .hero-section {
-        display: flex;
-        flex-direction: column-reverse;
-        align-items: center;
-        padding: 20px;
-        width: 32%;
-    }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 32px; }
+body { margin: 0; background: var(--page); color: var(--text); font: 400 17px/1.6 "Hanken Grotesk", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3, strong { color: var(--ink); font-weight: 600; }
+a { color: inherit; }
+.column { width: min(100% - 40px, 640px); margin-inline: auto; }
+.icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--spark); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.link:hover { color: var(--spark); }
+:is(a, button, summary):focus-visible { outline: 2px solid var(--spark); outline-offset: 4px; border-radius: 4px; }
+.skip { position: fixed; left: 16px; top: -80px; z-index: 9; background: var(--raised); color: var(--ink); padding: 10px 14px; }
+.skip:focus { top: 16px; }
 
-    .hero-section-2 {
-        width: 68%;
-    }
+.top { display: flex; justify-content: space-between; padding-top: 32px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.portrait { display: block; width: 92px; height: 92px; border-radius: 22px; margin: 56px 0 22px; }
+h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.025em; }
+.role { font-size: 18px; margin-top: 4px; }
+.bio { margin-top: 26px; font-size: 18px; }
+.bio + .bio { margin-top: 14px; }
+.actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; margin-top: 28px; font-size: 16px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.copy:hover { color: var(--ink); }
+kbd { font: inherit; font-size: 14px; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 7px; margin: 0 3px; }
+.touch { display: none; }
+@media (hover: none) { .keys { display: none; } .touch { display: inline; } }
 
-    .hero-section-sub-1 {
-        width: 260px;
-        max-width: 260px;
-        display: flex;
-        justify-content: center;
-    }
+section { margin-top: 84px; }
+h2 { font-size: 22px; letter-spacing: -.015em; }
+h2 + p { margin-top: 6px; }
 
-.hero-section-sub-2 {
-    width: 260px;
-    max-width: 260px;
-    display: flex;
-    justify-content: center;
-}
+.board { display: flex; justify-content: center; width: min(100%, 1120px); margin: 20px auto 26px; padding: 44px 24px 56px; position: relative; isolation: isolate; }
+.board::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(var(--grid) 1px, transparent 1px) center / 14px 14px;
+  -webkit-mask: linear-gradient(transparent, #000 14%, #000 86%, transparent); mask: linear-gradient(transparent, #000 14%, #000 86%, transparent); }
+.sheet { flex: 0 1 272px; min-width: 0; margin-inline: 1px; border-radius: 14px; padding: 16px 18px 14px; text-decoration: none; color: var(--fg); background: var(--bg);
+  border: 1px solid rgb(0 0 0 / .18); box-shadow: 0 14px 26px -12px rgb(0 0 0 / .45); transform: rotate(var(--tilt)) translateY(var(--drop)); transition: transform .22s ease; }
+.sheet:is(:hover, :focus-visible) { transform: translateY(-6px); z-index: 2; }
+.sheet b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.sheet span { display: block; font-size: 14px; line-height: 1.4; }
+.sheet svg { display: block; width: 100%; height: auto; margin: 10px 0; fill: none; stroke: var(--fg); stroke-width: 1.6; }
+.sheet svg text { font-size: 11px; fill: var(--fg); stroke: none; }
+.s1 { --bg: #15304a; --fg: #dbe9f5; --tilt: -5deg; --drop: -6px; }
+.s2 { --bg: #f3c65b; --fg: #2c2205; --tilt: 3.5deg; --drop: 16px; z-index: 1; }
+.s3 { --bg: #17493f; --fg: #dcf1ea; --tilt: -3deg; --drop: -8px; }
+.s4 { --bg: #eef2f4; --fg: #22313d; --tilt: 5deg; --drop: 12px; z-index: 1; }
+.s1 .wires, .s3 .axis { opacity: .5; }
+.s1 .bus { fill: #15304a; } .s1 .pmu { fill: #dbe9f5; }
+.s1 .bolt { fill: #f4b43c; stroke: none; } .s1 .ring { stroke: #f4b43c; }
+.s2 rect { fill: #22405e; stroke: none; }
+.s3 .curve { stroke: #ffffff; stroke-width: 2.4; } .s3 .limit { stroke: #f4b43c; stroke-dasharray: 5 4; }
+.s4 .lamp { stroke: #c46a00; stroke-width: 3; } .s4 .wall { stroke-width: 2.4; }
 
-    .hero-section-sub-2 {
-        max-width: 35%;
-    }
-    .hero-profile-image {
-        width: 100%;
-        height: 100%;
-        border-radius: 50%;
-        padding: 0px;
-    }
-    .publication-section-div {
-        display: flex;
-        flex-direction: row;
-        width: 100%;
-        gap: 40px;
-        padding: 20px;
-    }
-}
-@media only screen and (max-width: 600px) {
-    .hero-section {
-        display: flex;
-        padding: 20px 10px;
-        flex-direction: column-reverse;
-        align-items: center;
-    }
-    .hero-section-sub-1 {
-        max-width: 100%;
-        text-align: center;
-        padding: 0 10px;
-    }
-    .hero-section-sub-2 {
-        max-width: 100%;
-        padding: 0 10px;
-    }
-    .hero-profile-image {
-        width: 100%;
-        max-width: 200px;
-        height: 100%;
-        border-radius: 50%;
-        padding: 0px;
-    }
-    .my-links-div {
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-    .publication-section-div {
-        display: flex;
-        flex-direction: column;
-        padding: 10px 20px;
-        gap: 20px;
-    }
-    .publications-section-1, .publications-section-2 {
-        width: 100% !important;
-    }
-}
-.sub-div, .about-me-div {
-    padding: 20px 20px 10px;
-}
-img {
-    padding: 0px;
-    width: 200px;
-    height: 150px;
-    background-size: cover;
-}
-.my-links-div {
-    display: flex;
-    gap: 10px;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    padding-top: 12px;
-    width: 100%;
-    text-align: center;
+.project { border-bottom: 1px solid var(--line); }
+summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto 20px; gap: 2px 14px; padding: 18px 0; }
+summary::-webkit-details-marker { display: none; }
+.project-name { color: var(--ink); font-weight: 600; line-height: 1.35; }
+summary:hover .project-name { color: var(--spark); }
+.project-date { font-size: 15px; white-space: nowrap; }
+.project-line { grid-area: 2 / 1; font-size: 16px; line-height: 1.5; }
+.chevron { grid-area: 1 / 3; margin-top: 3px; transition: transform .2s; }
+[open] > summary .chevron { transform: rotate(180deg); }
+.project-body { padding: 4px 0 26px; font-size: 16px; }
+.project-body img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+.project-body p { margin: 16px 0 12px; }
 
+.timeline { display: grid; gap: 30px; margin-top: 28px; }
+.stop { display: grid; grid-template-columns: 150px 1fr; gap: 4px 18px; }
+.when { font-size: 15px; padding-top: 2px; }
+h3 { font-size: 17px; line-height: 1.4; }
+.where { font-size: 16px; }
+.stop ul { margin-top: 8px; padding-left: 18px; font-size: 16px; line-height: 1.5; }
+.stop li + li { margin-top: 5px; }
+.stop li::marker { color: var(--spark); }
+.tools { margin: 22px 0 0; display: grid; grid-template-columns: 150px 1fr; gap: 12px 18px; }
+dt { font-size: 15px; padding-top: 1px; } dd { margin: 0; color: var(--ink); }
+
+.mail { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 20px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.mail a { color: var(--ink); font-size: 22px; letter-spacing: -.015em; text-decoration: none; overflow-wrap: anywhere; }
+.mail a:hover { color: var(--spark); }
+.links { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 18px; }
+footer { margin-top: 80px; padding-bottom: 130px; font-size: 14px; }
+
+.dock { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 5; display: flex; gap: 2px; padding: 6px; background: var(--raised); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 28px -8px rgb(0 0 0 / .35); }
+.dock > * { position: relative; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; color: var(--text); }
+.dock > :is(:hover, [aria-current]) { background: var(--page); color: var(--ink); }
+.dock [aria-current]::after { content: ""; position: absolute; bottom: 5px; width: 12px; height: 2px; border-radius: 2px; background: var(--spark); }
+.tip { position: absolute; bottom: calc(100% + 12px); padding: 3px 9px; border-radius: 6px; background: var(--ink); color: var(--page); font-size: 13px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.dock > :is(:hover, :focus-visible) .tip { opacity: 1; }
+@media (hover: none) { .tip { display: none; } }
+.toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 6; padding: 9px 16px; border-radius: 9px; background: var(--ink); color: var(--page); font-size: 15px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.toast.on { opacity: 1; }
+
+@media (max-width: 860px) {
+  .board { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 18px; padding: 40px 24px; }
+  .sheet { margin: 0; --drop: 0px; }
+  .s1, .s3 { --tilt: -1.5deg; } .s2, .s4 { --tilt: 1.5deg; }
 }
-a.my-link {
-    border: 1px solid #ddd;
-    padding: 2px 10px;
-    border-radius: 100px;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    color: #000 !important;
-    text-decoration: none;
+@media (max-width: 560px) {
+  .board { gap: 12px; padding: 34px 16px; }
+  .sheet { padding: 12px 12px 10px; } .sheet b { font-size: 15px; } .sheet span { font-size: 13px; }
+  section { margin-top: 64px; }
+  .portrait { margin-top: 40px; }
+  .stop, .tools { grid-template-columns: 1fr; } .tools { gap: 2px; } dd + dt { margin-top: 12px; }
+  summary { grid-template-columns: 1fr 20px; }
+  .project-date { grid-area: 3 / 1; } .chevron { grid-area: 1 / 2; }
+  .dock > * { width: 42px; }
 }
-a {
-    color: #1772d0;
-    text-decoration: none;
-}
-p {
-    font-size: 13px;
-    font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    line-height: 20px;
-}
-footer {
-    color: #333;
-    text-align: center;
-    padding: 1rem 0;
-    margin-top: 2rem;
-    border-top: 1px solid #eee;
-}
-footer p {
-    margin: 0;
-}
-.paper-link-title {
-    color: #1772d0;
-    text-decoration: none;
-    font-weight: bold;
-}
-papertitle {
-    font-weight: bold;
-    font-size: 14px;
-}
-.pub-image {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-.skill-tag {
-    display: inline-block;
-    background: #f0f4ff;
-    border: 1px solid #c8d8f8;
-    border-radius: 4px;
-    padding: 2px 8px;
-    margin: 2px 3px 2px 0;
-    font-size: 12px;
-    color: #1772d0;
-}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media print { .dock, .toast, .board { display: none; } }
 </style>
 </head>
-
 <body>
-<div class="main-div">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 9-12h-7z"/></symbol>
+  <symbol id="i-path" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M12 8l5-1.500M12 12h8M12 16l5 1.500"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<a class="skip" href="#projects">Skip to projects</a>
 
-    <div style="width:100%; margin-right:auto; margin-left:auto;">
-        <div class="hero-section-1-and-2">
-
-            <!-- Right column: photo + links -->
-            <div class="hero-section">
-                <div class="hero-section-sub-1">
-                    <div class="my-links-div">
-                        <a class="my-link" href="mailto:shafkat.haque@ucalgary.ca">
-                            <i class="fas fa-envelope"></i> Email
-                        </a>
-                        <a class="my-link" href="assets/docs/Shafkat Haque.pdf" target="_blank">
-                            <i class="fas fa-file-alt"></i> CV
-                        </a>
-                        <a class="my-link" href="https://github.com/shafkathaque" target="_blank">
-                            <i class="fab fa-github"></i> GitHub
-                        </a>
-                        <a class="my-link" href="https://www.linkedin.com/in/shafkat-haque/" target="_blank">
-                            <i class="fab fa-linkedin"></i> LinkedIn
-                        </a>
-                    </div>
-                </div>
-                <div class="hero-section-sub-2">
-                    <img class="hero-profile-image" alt="Portrait of Shafkat Haque" src="assets/img/shafkat.jpg" style="border-radius: 0; width: 240px; height: 270px; object-fit: cover;">
-                </div>
-            </div>
-
-            <!-- Left column: bio + projects -->
-            <div class="hero-section-2">
-                <div class="about-me-div">
-                    <p style="font-size: 28px; font-family: 'Times New Roman', Times, serif; font-weight: bold; margin: 0 0 12px;">
-                        SHAFKAT HAQUE
-                    </p>
-                    <p style="text-align: justify;">
-                        I am an Electrical Engineering MEng student at the Schulich School of Engineering, University of Calgary, specializing in Energy and Environment. My experience spans power systems, grid-integrated renewable energy systems, ETAP simulation, OpenSolar PV design, and electrical system analysis. I am passionate about applying technical, analytical, and problem-solving skills toward innovative and sustainable energy solutions.
-                    </p>
-                </div>
-
-                <div class="sub-div">
-                    <h2 style="margin: 0 0 6px; font-size: 18px; font-weight: 400; text-decoration: underline;">Technical Interests</h2>
-                    <p style="font-size: 14px; text-align: justify;">
-                        My technical interests include power system analysis, load flow analysis, grid integration studies, renewable energy systems, ETAP and OpenSolar simulation, machine learning for energy applications, electrical system modeling, and HSE compliance in industrial environments.
-                    </p>
-                </div>
-
-
-                <div class="sub-div">
-                    <h2 style="margin: 0; font-size: 18px; font-weight: 400; text-decoration: underline;">Projects</h2>
-                </div>
-
-                <!-- 1. Fault Location -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Power Grid Fault Location.png" alt="Bar chart of faults located at the exact bus by L1 sparse recovery and pinfault with 32, 20 and 12 PMUs">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>PinFault: Fault Location on the IEEE 118-Bus Grid</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Dec. 2026</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Developed a Python tool that locates short circuits on a simulated transmission grid from the voltage readings of a few phasor measurement units (PMUs). Showed that faults at some neighbouring buses give identical readings, which limits methods such as L1 sparse recovery to 94.1% of buses with 32 PMUs, and resolved these ties by modelling the fault as a resistance. Averaged over the tested noise levels and fault resistances, exact-bus accuracy rose from 86.3% to 95.2% with 32 PMUs and from 59.2% to 80.9% with 12. Tested against unreported line outages and incorrect grid data.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="https://github.com/shafkathaque/pinfault" target="_blank" class="paper-link-title">View Code</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 2. Classroom Electrical Design -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Classroom Electrical Service Design.png" alt="Floor plan of two classrooms with lights, fans, sockets and wiring">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>LuxWire: Classroom Electrical Service Design</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Dec. 2026</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Developed a Python tool that designs lighting, fan, and socket layouts for classroom floors. Calculates lamp counts with the lumen method, sizes breakers and cables within voltage-drop limits, balances room loads across three phases, and exports layered DXF floor plans for AutoCAD. Compared three designs for an illustrative four-room floor, where zoned switching met the 300 lux target with an estimated 47% less lighting and fan energy than an over-lit layout.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="https://github.com/shafkathaque/luxwire" target="_blank" class="paper-link-title">View Code</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 3. Parallel Line Simulator -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Parallel Transmission Line Simulator.png" alt="PV curves with all lines in service and with Line 1 out">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>Parallel Transmission Line Simulator</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Dec. 2026</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Developed a Python tool that simulates the steady-state behaviour of overhead transmission lines operating in parallel, using exact (hyperbolic), nominal pi, and short-line models. Solves for voltages, line currents, losses, efficiency, and the loadability limit under a constant-power load, and generates PV curves, Ferranti effect, and current-sharing plots. Applied N-1 contingency analysis to an illustrative 230 kV, two-line case, where losing one line reduced the loadability limit from 361 MW to 172 MW. Validated the solver with automated tests against known analytical results.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="https://github.com/shafkathaque/gridparallel" target="_blank" class="paper-link-title">View Code</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 4. Solar PV -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Advanced Grid-Integrated Solar PV System Design and Impact Analysis.png" alt="Solar PV Project">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>Advanced Grid-Integrated Solar PV System Design and Impact Analysis</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Apr. 2026</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Developed and simulated a grid-integrated solar PV system using ETAP, performing load flow analysis, time-series simulation, reverse power flow studies, voltage regulation assessment, and N-1 contingency analysis for commercial electrical infrastructure. Designed and optimized a 363.55 kW rooftop photovoltaic system in OpenSolar, including PV layout development, string sizing, MPPT configuration, inverter selection, shading analysis, and annual energy yield estimation using Calgary-specific irradiance data. Produced detailed AutoCAD electrical single-line diagrams (SLD) for PV interconnection in compliance with the Canadian Electrical Code (CEC).
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="assets/docs/Advanced Grid-Integrated Solar PV System Design and Impact Analysis.pdf" target="_blank" class="paper-link-title">View Paper</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 5. Frequency Stability -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/FREQUENCY STABILITY WITH HIGH RENEWABLE PENETRATION.png" alt="Frequency Stability Project">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>Frequency Stability with High Renewable Penetration</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Dec. 2025</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Performed frequency-stability modeling by calculating inertia constants, RoCoF, and stability indices to assess renewable-rich grid performance. Evaluated a 45 MW disturbance to determine UFLS thresholds and system recovery characteristics. Compared NREL, ERCOT, and IEEE methodologies to synthesize key operational and modeling insights for low-inertia systems. Analyzed applicability of grid-forming inverters, synthetic inertia, and BESS for improving dynamic frequency support.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="assets/docs/Frequency Stability with High Renewable Penetration.pdf" target="_blank" class="paper-link-title">View Paper</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 6. Smart Buildings ML -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Optimizing Energy Consumption in Smart Buildings.png" alt="Smart Buildings ML Project">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>Optimizing Energy Consumption in Smart Buildings – A Machine Learning Approach</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Apr. 2025</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Devised and deployed machine learning models (Linear Regression, KNN, Random Forest) to predict real-time energy demand in commercial buildings. Engineered and merged multi-source datasets (building metadata and weather data) to generate feature-rich data pipelines, deriving HVAC, lighting, and occupancy proxies for enhanced model accuracy. Implemented data preprocessing pipelines using Scikit-learn's ColumnTransformer with StandardScaler and OneHotEncoder. Formulated learning and validation curves to analyze model complexity and prevent overfitting.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="assets/docs/Optimizing Energy Consumption in Smart Buildings – A Machine Learning Approach.pdf" target="_blank" class="paper-link-title">View Paper</a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 7. Water Quality -->
-                <div class="publication-section-div">
-                    <div class="publications-section-1" style="width: 200px; min-width: 160px;">
-                        <img class="pub-image" src="assets/img/Smart Water Quality Monitoring and Purification System.png" alt="Water Quality Project">
-                    </div>
-                    <div class="publications-section-2" style="flex: 1;">
-                        <p style="margin: 0 0 4px;">
-                            <papertitle>Smart Water Quality Monitoring and Purification System Development</papertitle>
-                            <span style="float: right; color: #666; font-style: italic;">Dec. 2021</span>
-                        </p>
-                        <p style="text-align: justify; margin: 6px 0;">
-                            Created an efficient water purification system using UV lights. Monitored water quality using pH sensor, Turbidity sensor, TDS meter, and Ultrasonic sensor. Programmed an Arduino microcontroller with Python to automate water quality monitoring. Purified water using Sediment (PP), Gas Filter (GAC), Black Carbon (CTO), Membrane, and Post Carbon Filter stages.
-                        </p>
-                        <p style="margin: 4px 0 0;">
-                            <a href="assets/docs/Smart Water Quality Monitoring and Purification System Development.pdf" target="_blank" class="paper-link-title">View Paper</a>
-                        </p>
-                    </div>
-                </div>
-
-
-                <!-- Education -->
-                <div class="sub-div">
-                    <h2 style="margin: 0 0 10px; font-size: 18px; font-weight: 400; text-decoration: underline;">Education</h2>
-                    <p style="margin: 0 0 4px;">
-                        <strong>Schulich School of Engineering, University of Calgary</strong>
-                        <span style="float: right; color: #666; font-style: italic;">Calgary, AB</span>
-                    </p>
-                    <p style="margin: 0 0 12px; font-style: italic;">MEng, Electrical and Computer Engineering — Specialization: Energy and Environment &nbsp;&nbsp; Expected Dec. 2026</p>
-                    <p style="margin: 0 0 4px;">
-                        <strong>BRAC University</strong>
-                        <span style="float: right; color: #666; font-style: italic;">Bangladesh</span>
-                    </p>
-                    <p style="margin: 0; font-style: italic;">BSc, Electrical and Electronics Engineering &nbsp;&nbsp; Aug. 2022</p>
-                </div>
-
-                <!-- Contact -->
-                <div class="sub-div">
-                    <h2 style="margin: 0 0 6px; font-size: 18px; font-weight: 400; text-decoration: underline;">Contact</h2>
-                    <p>Feel free to reach out for collaborations or engineering discussions.</p>
-                    <p><strong>Email:</strong> <a href="mailto:shafkat.haque@ucalgary.ca">shafkat.haque@ucalgary.ca</a></p>
-                    <p><strong>GitHub:</strong> <a href="https://github.com/shafkathaque" target="_blank">github.com/shafkathaque</a></p>
-                    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shafkat-haque/" target="_blank">linkedin.com/in/shafkat-haque</a></p>
-                </div>
-            </div>
-        </div>
+<main>
+  <header id="intro" class="column" data-spot>
+    <div class="top"><span>Calgary, Alberta</span><time id="clock"></time></div>
+    <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Shafkat Haque" width="288" height="288">
+    <h1>Shafkat Haque</h1>
+    <p class="role">Electrical engineering for power systems and renewable energy</p>
+    <p class="bio">I am an Electrical Engineering MEng student at the <strong>Schulich School of Engineering, University of Calgary</strong>, specializing in Energy and Environment. My experience spans power systems, grid-integrated renewable energy systems, ETAP simulation, OpenSolar PV design, and electrical system analysis.</p>
+    <p class="bio">I am passionate about applying technical, analytical, and problem-solving skills toward innovative and sustainable energy solutions.</p>
+    <div class="actions">
+      <button class="copy" type="button" data-copy><span class="keys">Press <kbd>C</kbd> to copy my email</span><span class="touch link">Copy my email</span></button>
+      <a class="link" href="assets/docs/Shafkat%20Haque.pdf" target="_blank" rel="noopener">View resume</a>
     </div>
+  </header>
 
-    <footer>
-        <p>&copy; Shafkat Haque 2026. All rights reserved.</p>
-    </footer>
+  <section id="projects" data-spot aria-labelledby="h-projects">
+    <div class="column">
+      <h2 id="h-projects">Projects</h2>
+      <p>Grids, solar, buildings, and the software to study them.</p>
+    </div>
+    <div class="board">
+      <a class="sheet s1" href="#pinfault"><b>PinFault</b>
+        <svg viewBox="0 0 256 164" aria-hidden="true"><g class="wires"><path d="M34 40L86 28"/><path d="M86 28L142 44"/><path d="M142 44L204 30"/><path d="M34 40L54 88"/><path d="M86 28L112 92"/><path d="M142 44L170 86"/><path d="M204 30L222 96"/><path d="M54 88L112 92"/><path d="M112 92L170 86"/><path d="M170 86L222 96"/><path d="M54 88L84 134"/><path d="M112 92L146 138"/><path d="M84 134L146 138"/><path d="M146 138L200 142"/><path d="M222 96L200 142"/><path d="M170 86L146 138"/></g><circle cx="34" cy="40" r="4" class="bus"/><circle cx="86" cy="28" r="6" class="pmu"/><circle cx="142" cy="44" r="4" class="bus"/><circle cx="204" cy="30" r="4" class="bus"/><circle cx="54" cy="88" r="6" class="pmu"/><circle cx="112" cy="92" r="4" class="bus"/><circle cx="222" cy="96" r="6" class="pmu"/><circle cx="84" cy="134" r="4" class="bus"/><circle cx="146" cy="138" r="6" class="pmu"/><circle cx="200" cy="142" r="4" class="bus"/><circle class="ring" cx="170" cy="86" r="17"/><path class="bolt" d="m173 73-10 15h6l-2 11 10-15h-6z"/></svg>
+        <span>Which bus has the fault?</span></a>
+      <a class="sheet s2" href="#solar"><b>Rooftop solar</b>
+        <svg viewBox="0 0 256 164" aria-hidden="true"><path d="M24 20h208v132H24z"/><rect x="36" y="34" width="28" height="26"/><rect x="67" y="34" width="28" height="26"/><rect x="98" y="34" width="28" height="26"/><rect x="129" y="34" width="28" height="26"/><rect x="160" y="34" width="28" height="26"/><rect x="191" y="34" width="28" height="26"/><rect x="36" y="63" width="28" height="26"/><rect x="67" y="63" width="28" height="26"/><rect x="98" y="63" width="28" height="26"/><rect x="129" y="63" width="28" height="26"/><rect x="36" y="92" width="28" height="26"/><rect x="67" y="92" width="28" height="26"/><rect x="98" y="92" width="28" height="26"/><rect x="129" y="92" width="28" height="26"/><rect x="36" y="121" width="28" height="26"/><rect x="67" y="121" width="28" height="26"/><rect x="98" y="121" width="28" height="26"/><rect x="129" y="121" width="28" height="26"/><rect x="160" y="121" width="28" height="26"/><rect x="191" y="121" width="28" height="26"/><path d="M164 66h54v48h-54zM164 66l54 48M218 66l-54 48"/></svg>
+        <span>363.55 kW on one roof</span></a>
+      <a class="sheet s3" href="#frequency"><b>Grid frequency</b>
+        <svg viewBox="0 0 256 164" aria-hidden="true"><path class="axis" d="M20 12v136h222"/><path class="limit" d="M20 128h222"/><path class="curve" d="M20 32h30c12 26 24 58 58 66 34 6 50-20 72-32 18-9 40-8 60-9"/><text x="24" y="26">60 Hz</text><text x="146" y="144">Load shedding</text></svg>
+        <span>A 45 MW disturbance over time</span></a>
+      <a class="sheet s4" href="#luxwire"><b>LuxWire</b>
+        <svg viewBox="0 0 256 164" aria-hidden="true"><path class="wall" d="M24 28h104v118H24zM136 28h100v118H136z"/><g class="lamp"><path d="M38 52h30"/><path d="M38 86h30"/><path d="M38 120h30"/><path d="M88 52h30"/><path d="M88 86h30"/><path d="M88 120h30"/><path d="M152 52h30"/><path d="M152 86h30"/><path d="M152 120h30"/><path d="M196 52h30"/><path d="M196 86h30"/><path d="M196 120h30"/></g><circle cx="78" cy="69" r="9"/><path d="M69 69h18M78 60v18"/><circle cx="78" cy="103" r="9"/><path d="M69 103h18M78 94v18"/><circle cx="190" cy="69" r="9"/><path d="M181 69h18M190 60v18"/><circle cx="190" cy="103" r="9"/><path d="M181 103h18M190 94v18"/><path d="M128 146v10h40"/></svg>
+        <span>A classroom, wired and lit</span></a>
+    </div>
+    <div class="column">
+      <details class="project" id="pinfault">
+        <summary>
+          <span class="project-name">PinFault: Fault Location on the IEEE 118-Bus Grid</span>
+          <span class="project-date">Dec. 2026</span>
+          <span class="project-line">Finds short circuits on a 118-bus grid from a few voltage sensors.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Power%20Grid%20Fault%20Location.png" alt="Bar chart of faults located at the exact bus by L1 sparse recovery and pinfault with 32, 20 and 12 PMUs" width="1056" height="656" loading="lazy">
+          <p>Developed a Python tool that locates short circuits on a simulated transmission grid from the voltage readings of a few phasor measurement units (PMUs). Showed that faults at some neighbouring buses give identical readings, which limits methods such as L1 sparse recovery to 94.1% of buses with 32 PMUs, and resolved these ties by modelling the fault as a resistance. Averaged over the tested noise levels and fault resistances, exact-bus accuracy rose from 86.3% to 95.2% with 32 PMUs and from 59.2% to 80.9% with 12. Tested against unreported line outages and incorrect grid data.</p>
+          <a class="link" href="https://github.com/shafkathaque/pinfault" target="_blank" rel="noopener">View code</a>
+        </div>
+      </details>
+      <details class="project" id="luxwire">
+        <summary>
+          <span class="project-name">LuxWire: Classroom Electrical Service Design</span>
+          <span class="project-date">Dec. 2026</span>
+          <span class="project-line">Designs classroom lighting, fans, sockets and the circuits behind them.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Classroom%20Electrical%20Service%20Design.png" alt="Floor plan of two classrooms with lights, fans, sockets and wiring" width="1022" height="590" loading="lazy">
+          <p>Developed a Python tool that designs lighting, fan, and socket layouts for classroom floors. Calculates lamp counts with the lumen method, sizes breakers and cables within voltage-drop limits, balances room loads across three phases, and exports layered DXF floor plans for AutoCAD. Compared three designs for an illustrative four-room floor, where zoned switching met the 300 lux target with an estimated 47% less lighting and fan energy than an over-lit layout.</p>
+          <a class="link" href="https://github.com/shafkathaque/luxwire" target="_blank" rel="noopener">View code</a>
+        </div>
+      </details>
+      <details class="project" id="parallel-lines">
+        <summary>
+          <span class="project-name">Parallel Transmission Line Simulator</span>
+          <span class="project-date">Dec. 2026</span>
+          <span class="project-line">Simulates transmission lines running side by side, and what happens when one is lost.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Parallel%20Transmission%20Line%20Simulator.png" alt="PV curves with all lines in service and with Line 1 out" width="1058" height="658" loading="lazy">
+          <p>Developed a Python tool that simulates the steady-state behaviour of overhead transmission lines operating in parallel, using exact (hyperbolic), nominal pi, and short-line models. Solves for voltages, line currents, losses, efficiency, and the loadability limit under a constant-power load, and generates PV curves, Ferranti effect, and current-sharing plots. Applied N-1 contingency analysis to an illustrative 230 kV, two-line case, where losing one line reduced the loadability limit from 361 MW to 172 MW. Validated the solver with automated tests against known analytical results.</p>
+          <a class="link" href="https://github.com/shafkathaque/gridparallel" target="_blank" rel="noopener">View code</a>
+        </div>
+      </details>
+      <details class="project" id="solar">
+        <summary>
+          <span class="project-name">Advanced Grid-Integrated Solar PV System Design and Impact Analysis</span>
+          <span class="project-date">Apr. 2026</span>
+          <span class="project-line">A 363.55 kW rooftop solar design and its effect on the local grid.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Advanced%20Grid-Integrated%20Solar%20PV%20System%20Design%20and%20Impact%20Analysis.png" alt="Solar PV Project" width="1434" height="938" loading="lazy">
+          <p>Developed and simulated a grid-integrated solar PV system using ETAP, performing load flow analysis, time-series simulation, reverse power flow studies, voltage regulation assessment, and N-1 contingency analysis for commercial electrical infrastructure. Designed and optimized a 363.55 kW rooftop photovoltaic system in OpenSolar, including PV layout development, string sizing, MPPT configuration, inverter selection, shading analysis, and annual energy yield estimation using Calgary-specific irradiance data. Produced detailed AutoCAD electrical single-line diagrams (SLD) for PV interconnection in compliance with the Canadian Electrical Code (CEC).</p>
+          <a class="link" href="assets/docs/Advanced%20Grid-Integrated%20Solar%20PV%20System%20Design%20and%20Impact%20Analysis.pdf" target="_blank" rel="noopener">View paper</a>
+        </div>
+      </details>
+      <details class="project" id="frequency">
+        <summary>
+          <span class="project-name">Frequency Stability with High Renewable Penetration</span>
+          <span class="project-date">Dec. 2025</span>
+          <span class="project-line">How a grid with little inertia responds to a 45 MW disturbance.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/FREQUENCY%20STABILITY%20WITH%20HIGH%20RENEWABLE%20PENETRATION.png" alt="Frequency Stability Project" width="790" height="494" loading="lazy">
+          <p>Performed frequency-stability modeling by calculating inertia constants, RoCoF, and stability indices to assess renewable-rich grid performance. Evaluated a 45 MW disturbance to determine UFLS thresholds and system recovery characteristics. Compared NREL, ERCOT, and IEEE methodologies to synthesize key operational and modeling insights for low-inertia systems. Analyzed applicability of grid-forming inverters, synthetic inertia, and BESS for improving dynamic frequency support.</p>
+          <a class="link" href="assets/docs/Frequency%20Stability%20with%20High%20Renewable%20Penetration.pdf" target="_blank" rel="noopener">View paper</a>
+        </div>
+      </details>
+      <details class="project" id="buildings">
+        <summary>
+          <span class="project-name">Optimizing Energy Consumption in Smart Buildings – A Machine Learning Approach</span>
+          <span class="project-date">Apr. 2025</span>
+          <span class="project-line">Predicts the energy demand of commercial buildings with machine learning.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Optimizing%20Energy%20Consumption%20in%20Smart%20Buildings.png" alt="Smart Buildings ML Project" width="1660" height="1184" loading="lazy">
+          <p>Devised and deployed machine learning models (Linear Regression, KNN, Random Forest) to predict real-time energy demand in commercial buildings. Engineered and merged multi-source datasets (building metadata and weather data) to generate feature-rich data pipelines, deriving HVAC, lighting, and occupancy proxies for enhanced model accuracy. Implemented data preprocessing pipelines using Scikit-learn's ColumnTransformer with StandardScaler and OneHotEncoder. Formulated learning and validation curves to analyze model complexity and prevent overfitting.</p>
+          <a class="link" href="assets/docs/Optimizing%20Energy%20Consumption%20in%20Smart%20Buildings%20%E2%80%93%20A%20Machine%20Learning%20Approach.pdf" target="_blank" rel="noopener">View paper</a>
+        </div>
+      </details>
+      <details class="project" id="water">
+        <summary>
+          <span class="project-name">Smart Water Quality Monitoring and Purification System Development</span>
+          <span class="project-date">Dec. 2021</span>
+          <span class="project-line">A sensor-monitored water purifier built around an Arduino.</span>
+          <svg class="icon chevron" aria-hidden="true"><use href="#i-down"/></svg>
+        </summary>
+        <div class="project-body">
+          <img src="assets/img/Smart%20Water%20Quality%20Monitoring%20and%20Purification%20System.png" alt="Water Quality Project" width="728" height="708" loading="lazy">
+          <p>Created an efficient water purification system using UV lights. Monitored water quality using pH sensor, Turbidity sensor, TDS meter, and Ultrasonic sensor. Programmed an Arduino microcontroller with Python to automate water quality monitoring. Purified water using Sediment (PP), Gas Filter (GAC), Black Carbon (CTO), Membrane, and Post Carbon Filter stages.</p>
+          <a class="link" href="assets/docs/Smart%20Water%20Quality%20Monitoring%20and%20Purification%20System%20Development.pdf" target="_blank" rel="noopener">View paper</a>
+        </div>
+      </details>
+    </div>
+  </section>
 
-</div>
+  <section id="experience" class="column" data-spot aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <div class="timeline">
+      <div class="stop"><span class="when">May 2025</span><div>
+        <h3>Volunteer, Awards Committee and Health and Dental Service Standard Committee</h3>
+        <p class="where">Graduate Students’ Association, University of Calgary</p>
+        <ul><li>Optimized plans for student welfare with committee members.</li><li>Contributed to the panel by fulfilling assigned works and tasks.</li></ul></div></div>
+      <div class="stop"><span class="when">Oct. 2022 to<br>Mar. 2024</span><div>
+        <h3>Digital Marketing Executive</h3>
+        <p class="where">DigiFea, Dhaka</p>
+        <ul><li>Planned and executed search engine optimization strategies for client businesses.</li><li>Created, launched, and optimized Google Ads campaigns, managing budgets and testing.</li><li>Communicated with international clients to gather requirements and provide updates.</li></ul></div></div>
+      <div class="stop"><span class="when">Jan. 2021</span><div>
+        <h3>Assistant Director, Electrical and Electronics Club</h3>
+        <p class="where">BRAC University, Dhaka</p>
+        <ul><li>Assisted in planning technical workshops, seminars, and industry talks.</li><li>Coordinated circuit design contests, robotics competitions, and project showcases.</li></ul></div></div>
+    </div>
+  </section>
+
+  <section id="education" class="column" aria-labelledby="h-edu">
+    <h2 id="h-edu">Education</h2>
+    <div class="timeline">
+      <div class="stop"><span class="when">Expected Dec. 2026</span><div>
+        <h3>MEng, Electrical and Computer Engineering</h3>
+        <p class="where">Schulich School of Engineering, University of Calgary<br>Specialization: Energy and Environment</p></div></div>
+      <div class="stop"><span class="when">Aug. 2022</span><div>
+        <h3>BSc, Electrical and Electronics Engineering</h3>
+        <p class="where">BRAC University, Bangladesh</p></div></div>
+    </div>
+  </section>
+
+  <section id="tools" class="column" aria-labelledby="h-tools">
+    <h2 id="h-tools">Tools and interests</h2>
+    <dl class="tools">
+      <dt>Power and design</dt><dd>ETAP, OpenSolar, AutoCAD, Revit, SolidWorks</dd>
+      <dt>Circuits</dt><dd>Cadence, PSpice, Arduino</dd>
+      <dt>Code and data</dt><dd>Python, MATLAB, Power BI, Excel</dd>
+      <dt>Interests</dt><dd>Power system analysis, load flow analysis, grid integration studies, renewable energy systems, machine learning for energy applications, electrical system modeling, and HSE compliance in industrial environments</dd>
+    </dl>
+  </section>
+
+  <section id="contact" class="column" data-spot aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <p>Feel free to reach out for collaborations or engineering discussions.</p>
+    <div class="mail"><a href="mailto:shafkat.haque@ucalgary.ca">shafkat.haque@ucalgary.ca</a><button class="link" type="button" data-copy>Copy</button></div>
+    <div class="links">
+      <a class="link" href="https://github.com/shafkathaque" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.linkedin.com/in/shafkat-haque/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="assets/docs/Shafkat%20Haque.pdf" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </section>
+</main>
+<footer class="column">© Shafkat Haque 2026. All rights reserved.</footer>
+
+<nav class="dock" aria-label="Page">
+  <a href="#intro" aria-label="Intro"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span class="tip" aria-hidden="true">Intro</span></a>
+  <a href="#projects" aria-label="Projects"><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span class="tip" aria-hidden="true">Projects</span></a>
+  <a href="#experience" aria-label="Experience"><svg class="icon" aria-hidden="true"><use href="#i-path"/></svg><span class="tip" aria-hidden="true">Experience</span></a>
+  <a href="#contact" aria-label="Contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span class="tip" aria-hidden="true">Contact</span></a>
+  <a href="assets/docs/Shafkat%20Haque.pdf" target="_blank" rel="noopener" aria-label="Resume"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span class="tip" aria-hidden="true">Resume</span></a>
+  <button type="button" id="theme" aria-label="Switch between light and dark"><svg class="icon" aria-hidden="true"><use href="#i-theme"/></svg><span class="tip" aria-hidden="true">Light or dark</span></button>
+</nav>
+<div class="toast" role="status"></div>
+
+<script>
+const root = document.documentElement, toast = document.querySelector('.toast');
+const email = 'shafkat.haque@ucalgary.ca';
+let hide;
+async function copyEmail() {
+  let message = 'Email copied';
+  try { await navigator.clipboard.writeText(email); } catch { message = email; }
+  toast.textContent = message;
+  toast.classList.add('on');
+  clearTimeout(hide);
+  hide = setTimeout(() => toast.classList.remove('on'), 2200);
+}
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', copyEmail));
+addEventListener('keydown', e => {
+  if (e.key.toLowerCase() === 'c' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat) copyEmail();
+});
+
+document.getElementById('theme').addEventListener('click', () => {
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+});
+
+const clock = document.getElementById('clock');
+// Alberta stays on UTC-6 all year; fixed here because older browsers still expect a clock change
+const format = new Intl.DateTimeFormat('en-CA', { timeZone: 'Etc/GMT+6', hour: 'numeric', minute: '2-digit' });
+const tick = () => { clock.textContent = format.format(new Date()); };
+tick(); setInterval(tick, 10000);
+
+function openTarget() {
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target?.matches('details')) { target.open = true; target.scrollIntoView(); }
+}
+document.querySelectorAll('.sheet').forEach(a => a.addEventListener('click', () => setTimeout(openTarget)));
+addEventListener('hashchange', openTarget);
+openTarget();
+
+const spots = [...document.querySelectorAll('[data-spot]')];
+function mark() {
+  const end = innerHeight + scrollY >= document.body.scrollHeight - 4;
+  const now = end ? spots.at(-1) : spots.findLast(s => s.getBoundingClientRect().top < innerHeight * .4) ?? spots[0];
+  document.querySelectorAll('.dock a').forEach(a => {
+    if (a.hash === '#' + now.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  });
+}
+addEventListener('scroll', mark, { passive: true });
+addEventListener('resize', mark);
+mark();
+</script>
 </body>
 </html>
